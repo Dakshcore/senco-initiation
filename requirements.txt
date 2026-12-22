@@ -1,7 +1,7 @@
 numpy
 pandas
 openpyxl
-pypdf
+pypdf==7.4.2
 markdown
 scipy
 matplotlib

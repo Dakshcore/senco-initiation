@@ -3,7 +3,7 @@ id,call_quarter,page,speaker,quote,metric,guided_value,target_period,actual_valu
 ,Q3FY25,4,Sen,"in the coming quarter for the remaining February and March, there are 5 to 6 stores that are in the pipeline.",showroom_additions,5-6 stores,Q4FY25,,,,"2-3 own, 2-3 franchise"
 ,Q3FY25,5,Sen,"gradually, under Sennes we will be opening 3 to 4 lab grown diamonds, leather bags and perfume stores.",showroom_additions,3-4 Sennes stores,unspecified,,,,Sennes Fashion lifestyle format
 ,Q3FY25,5,Sen,"we will be doing it in this financial year, and we will continue to give our best efforts and continue to grow at 18% to 20% in the next financial year as well.",revenue_growth,18-20%,FY26,,,,
-,Q3FY25,5,Sen,"going forward for the new financial year, we will continue to endeavour to open about 20 odd stores, 8 to 10 company -owned-company-operated stores and 8 to 10 franchisees.",showroom_additions,~20 stores,FY26,,,,"8-10 company-owned, 8-10 franchise"
+,Q3FY25,5,Sen,"going forward for the new financial year, we will continue to endeavour to open about 20 odd stores, 8 to 10 company-owned-company-operated stores and 8 to 10 franchisees.",showroom_additions,~20 stores,FY26,,,,"8-10 company-owned, 8-10 franchise"
 ,Q3FY25,7,Banka,"Over 3 to 4 quarters, you will always find 14% to 15% gross margin and 7% to 8% EBITDA margin.",gross_margin,14-15%,medium term,,,,Same sentence also gives 7-8% EBITDA
 ,Q3FY25,7,Banka,"We hope and are confident that in Q4, we will deliver 7% to 7.5% EBITDA margin.",ebitda_margin,7-7.5%,Q4FY25,,,,
 ,Q3FY25,10,Sen,"For Senco, it is about 10% to 11% share, which we intend to take towards 14% to 15%.",diamond_share,14-15%,medium term,,,,Studded/diamond share of sales; current 10-11%
@@ -44,4 +44,4 @@ id,call_quarter,page,speaker,quote,metric,guided_value,target_period,actual_valu
 ,Q1FY26,16,Sen,"FY '26, I do not see it from our side crossing, I do not see.",other,LGD revenue below INR 50 Cr,FY26,,,,Reply to analyst's INR 50 Cr question
 ,Q1FY26,18,Banka,"the difference will not be more than 100 basis points is max variation which can happen, if at all.",ebitda_margin,Quarterly variation max 100 bps,unspecified,,,,Quarter-to-quarter EBITDA margin swing
 ,Q1FY26,20,Sen,"we have always said that we want to open 18 to 20 stores every year, year-after-year",showroom_additions,18-20 stores per year,FY27 onward,,,,Funded by profits and equivalent debt
-,Q1FY26,20,Sen,"that 50%-50% can become 70% -- 65%, 70% franchisee and 25%, 3 0% owned stores.",franchise_mix,"65-70% franchise, 25-30% owned",medium term,,,,Internal aspiration; base plan 50-50
+,Q1FY26,20,Sen,"that 50%-50% can become 70% -- 65%, 70% franchisee and 25%, 30% owned stores.",franchise_mix,"65-70% franchise, 25-30% owned",medium term,,,,Internal aspiration; base plan 50-50

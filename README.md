@@ -68,7 +68,9 @@ audited consolidated figure from the Screener export where one exists, otherwise
 on a later call (with a verbatim, page-checked quote). The guided ranges and scoring basis for each statement are
 in `data/delivery_rules.csv`; the full detail is written to `data/delivery.csv`.
 
-`senco/guidance.py check` confirms every quote in `data/guidance.csv` appears on the transcript page it cites.
+`senco/guidance.py check` confirms every quote in `data/guidance.csv` appears on the transcript page it cites, and
+exits with 1 if any does not. pypdf is pinned because versions space the same page differently (6.19.0 reads "21%" as
+"2 1%"), which breaks the match. After changing the pin, rerun `python -m senco.transcripts` and the check.
 
 `senco/financials.py` loads the P&L, quarters, balance sheet and cash flow into pandas tables and computes
 annual ratios. The tests check that every year ties out: the P&L builds to profit before tax, PBT less tax

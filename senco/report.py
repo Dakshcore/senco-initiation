@@ -347,10 +347,9 @@ def stamp(pdf: Path) -> None:
     fig.savefig(buf, format="pdf", transparent=True)
     plt.close(fig)
     overlay = PdfReader(buf).pages[0]
-    writer = PdfWriter()
-    for page in reader.pages:
+    writer = PdfWriter(clone_from=reader)
+    for page in writer.pages:
         page.merge_page(overlay)
-        writer.add_page(page)
     with open(pdf, "wb") as fh:
         writer.write(fh)
 

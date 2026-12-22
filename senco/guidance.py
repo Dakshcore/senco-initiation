@@ -1,7 +1,8 @@
 """Merge the per-batch guidance extracts into data/guidance.csv and check every quote against its page.
 
 `python -m senco.guidance merge` combines data/guidance_parts/part*.csv in call order and numbers the rows.
-`python -m senco.guidance check` confirms each quote appears, after normalising, on the PDF page it cites.
+`python -m senco.guidance check` confirms each quote appears, after normalising, on the PDF page it cites,
+and exits with 1 if any does not.
 """
 from __future__ import annotations
 
@@ -78,4 +79,6 @@ if __name__ == "__main__":
     for q in quarters():
         print(f"{q}: {per_call.get(q, 0)}")
     print(f"total rows: {len(rows)}; passed: {len(rows) - len({b.split(':')[0] for b in bad})} of {len(rows)}")
-    print("\n".join(bad))
+    if bad:
+        print("\n".join(bad))
+        sys.exit(1)
